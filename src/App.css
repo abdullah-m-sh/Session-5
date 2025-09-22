@@ -1,0 +1,30 @@
+.App {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.App div:not(:first-of-type) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.App.light{
+  color: black;
+  background-color: white;
+}
+.App.dark {
+  color: white;
+  background-color: black;
+}
+.App.pink {
+  color: black;
+  background-color: pink;
+}
+.App.gray {
+  background-color: gray;
+}
